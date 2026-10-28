@@ -15,7 +15,7 @@ spec:
   secretTemplate:
     labels:
       eda.nokia.com/ca: "node"
-      eda.nokia.com/backup: "true"
+      eda.nokia.com/backup: "false"
   usages:
     - digital signature
     - cert sign
@@ -58,7 +58,7 @@ spec:
   secretName: eda-node-intermediate-ca
   secretTemplate:
     labels:
-      eda.nokia.com/backup: "true"
+      eda.nokia.com/backup: "false"
   usages:
     - digital signature
     - cert sign

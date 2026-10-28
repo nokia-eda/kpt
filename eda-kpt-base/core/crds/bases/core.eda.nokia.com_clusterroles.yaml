@@ -66,6 +66,7 @@ spec:
                         The API group can be a wildcard ("*"), in which case it will match any API group.
                       items:
                         minLength: 1
+                        pattern: ^(?:\*|[a-z0-9]([-a-z0-9]*[a-z0-9])?(\.[a-z0-9]([-a-z0-9]*[a-z0-9])?)*(?:/(?:\*|v[0-9]+((alpha|beta)[0-9]+)?))?)$
                         type: string
                       minItems: 1
                       type: array
@@ -84,6 +85,7 @@ spec:
                         in the matching API groups.
                       items:
                         minLength: 1
+                        pattern: ^(?:\*|[a-z]([-a-z0-9]*[a-z0-9])?)$
                         type: string
                       minItems: 1
                       type: array
